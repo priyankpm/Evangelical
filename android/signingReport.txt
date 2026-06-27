@@ -1,0 +1,332 @@
+> Task :gradle:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle:compileKotlin UP-TO-DATE
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy NO-SOURCE
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+
+> Task :app:signingReport
+Variant: debug
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+Variant: release
+Config: release
+Store: /home/aditya/work/other/Whiskers-Flutter-App/android/app/upload-keystore.jks
+Alias: upload
+MD5: 5B:18:EC:EB:C2:B1:33:D4:14:44:8E:6C:B8:54:76:F5
+SHA1: EE:39:69:DA:64:F1:29:E1:75:85:05:7B:DB:62:FB:59:43:F4:E1:E2
+SHA-256: 3D:DC:95:4F:0C:6A:7A:39:B9:0A:FA:DC:95:53:83:78:65:D5:32:FE:CB:12:8D:82:A2:03:B6:F2:D2:6B:CB:49
+Valid until: Sunday, March 30, 2053
+----------
+Variant: profile
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :app_links:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :camera_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :connectivity_plus:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :device_info_plus:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :firebase_core:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :flutter_appauth:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :flutter_local_notifications:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :flutter_native_video_trimmer:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :flutter_plugin_android_lifecycle:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :flutter_secure_storage:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :get_thumbnail_video:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :google_sign_in_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :image_cropper:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :image_picker_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :package_info_plus:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :path_provider_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :permission_handler_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :share_plus:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :shared_preferences_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :speech_to_text:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :sqflite_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :url_launcher_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :vibration:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :video_player_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+> Task :wakelock_plus:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: /home/aditya/.android/debug.keystore
+Alias: AndroidDebugKey
+MD5: E3:7F:1C:DE:A1:52:6B:F7:19:E3:DA:25:B0:90:86:55
+SHA1: BC:9B:88:F1:3D:39:A2:6B:83:59:6F:45:D3:8B:33:43:E1:F2:F6:66
+SHA-256: 16:C0:3F:B0:14:12:E9:8A:6D:80:BE:EB:42:6B:32:8E:7D:03:60:C9:9E:32:79:BA:0D:20:22:7F:74:59:04:B6
+Valid until: Monday, August 9, 2055
+----------
+
+[Incubating] Problems report is available at: file:///home/aditya/work/other/Whiskers-Flutter-App/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.12/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 1s
+30 actionable tasks: 26 executed, 4 up-to-date

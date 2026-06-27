@@ -1,0 +1,135 @@
+{
+  "project_info": {
+    "project_number": "60323021536",
+    "project_id": "whiskers-app-7e674",
+    "storage_bucket": "whiskers-app-7e674.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60323021536:android:a482a2aeb23294d4a28685",
+        "android_client_info": {
+          "package_name": "com.onesol.pet.whiskers_flutter_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "60323021536-i851hm354gl0fqishpvs4g2rv8jf2re0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgNjfhReDOGaHYlY3OcwFzKQ34z6KlVJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "60323021536-i851hm354gl0fqishpvs4g2rv8jf2re0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60323021536:android:8d180c46033c1f00a28685",
+        "android_client_info": {
+          "package_name": "com.whiskersaipet.evangelical"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "60323021536-i851hm354gl0fqishpvs4g2rv8jf2re0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgNjfhReDOGaHYlY3OcwFzKQ34z6KlVJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "60323021536-i851hm354gl0fqishpvs4g2rv8jf2re0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60323021536:android:35d4a8dd0ca8c706a28685",
+        "android_client_info": {
+          "package_name": "com.whiskersaipet.whiskersapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "60323021536-i851hm354gl0fqishpvs4g2rv8jf2re0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgNjfhReDOGaHYlY3OcwFzKQ34z6KlVJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "60323021536-i851hm354gl0fqishpvs4g2rv8jf2re0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60323021536:android:8d180c46033c1f00a28685",
+        "android_client_info": {
+          "package_name": "com.whiskersaipet.evangelical"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgNjfhReDOGaHYlY3OcwFzKQ34z6KlVJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60323021536:android:8d180c46033c1f00a28685",
+        "android_client_info": {
+          "package_name": "com.whiskersaipet.evangelical"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgNjfhReDOGaHYlY3OcwFzKQ34z6KlVJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
